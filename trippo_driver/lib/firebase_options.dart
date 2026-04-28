@@ -17,29 +17,17 @@ import 'package:flutter/foundation.dart'
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
-      throw UnsupportedError(
-        'DefaultFirebaseOptions have not been configured for web - '
-        'you can reconfigure this by running the FlutterFire CLI again.',
-      );
+      return web;
     }
     switch (defaultTargetPlatform) {
       case TargetPlatform.android:
         return android;
       case TargetPlatform.iOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for ios - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return ios;
       case TargetPlatform.macOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for macos - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return macos;
       case TargetPlatform.windows:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for windows - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return windows;
       case TargetPlatform.linux:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for linux - '
@@ -53,10 +41,49 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyCxbxTJOfO-sFfSV2tg6DRQj9OqiDnHSek',
-    appId: '1:1026243871590:android:a7994a12e9d25be7997ea7',
-    messagingSenderId: '1026243871590',
-    projectId: 'ridewithus-e7ed1',
-    storageBucket: 'ridewithus-e7ed1.appspot.com',
+    apiKey: 'AIzaSyCvYhVElSpyl0yv1VgUVGV_xvogH-MXCD0',
+    appId: '1:676338050831:android:1e8995d69f0c7c6184c07a',
+    messagingSenderId: '676338050831',
+    projectId: 'gkfc-trippo-app',
+    storageBucket: 'gkfc-trippo-app.firebasestorage.app',
   );
+
+  static const FirebaseOptions web = FirebaseOptions(
+    apiKey: 'AIzaSyAF4NWeOKqSAlqefw4exeKsc91yzOMq000',
+    appId: '1:676338050831:web:2cfcc6e6b6344b0e84c07a',
+    messagingSenderId: '676338050831',
+    projectId: 'gkfc-trippo-app',
+    authDomain: 'gkfc-trippo-app.firebaseapp.com',
+    storageBucket: 'gkfc-trippo-app.firebasestorage.app',
+    measurementId: 'G-EFQJWQ6YYE',
+  );
+
+  static const FirebaseOptions macos = FirebaseOptions(
+    apiKey: 'AIzaSyCM-9-0tLWx1ZJ1pMhTaVj84GUXDZ1DF4A',
+    appId: '1:676338050831:ios:551ffbf58e45279684c07a',
+    messagingSenderId: '676338050831',
+    projectId: 'gkfc-trippo-app',
+    storageBucket: 'gkfc-trippo-app.firebasestorage.app',
+    iosBundleId: 'dev.hyderali.trippodriver',
+  );
+
+  static const FirebaseOptions ios = FirebaseOptions(
+    apiKey: 'AIzaSyCM-9-0tLWx1ZJ1pMhTaVj84GUXDZ1DF4A',
+    appId: '1:676338050831:ios:551ffbf58e45279684c07a',
+    messagingSenderId: '676338050831',
+    projectId: 'gkfc-trippo-app',
+    storageBucket: 'gkfc-trippo-app.firebasestorage.app',
+    iosBundleId: 'dev.hyderali.trippodriver',
+  );
+
+  static const FirebaseOptions windows = FirebaseOptions(
+    apiKey: 'AIzaSyAF4NWeOKqSAlqefw4exeKsc91yzOMq000',
+    appId: '1:676338050831:web:b4faf06ffce2edae84c07a',
+    messagingSenderId: '676338050831',
+    projectId: 'gkfc-trippo-app',
+    authDomain: 'gkfc-trippo-app.firebaseapp.com',
+    storageBucket: 'gkfc-trippo-app.firebasestorage.app',
+    measurementId: 'G-ZVRVHD7WCJ',
+  );
+
 }
